@@ -23,4 +23,6 @@ public class ClientePremium extends Cliente {
         return descuento;
     }
 
+    @Override
+    public String toString()  { return "[CLIENTE PREMIUM] " + super.toString(); }
 }
